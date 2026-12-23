@@ -1,0 +1,12 @@
+===== SECURITY ANALYSIS REPORT =====
+Report Date: 2026-12-23 15:51:17
+Total Log Entries: 6
+Successful Logins: 2
+Failed Logins: 4
+
+Failed Login Details:
+192.168.1.20 : 3 failed attempts
+192.168.1.50 : 1 failed attempts
+
+Suspicious IP Addresses:
+WARNING: 192.168.1.20 has suspicious login activity
